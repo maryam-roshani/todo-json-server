@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "test@example.com",
+      "password": "TestPass123!"
+    },
+    {
+      "id": "e813",
+      "username": "maryam",
+      "password": "m@RYAM2934991"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "101",
+      "userId": "1",
+      "title": "Buy groceries",
+      "description": "Milk, Bread, Eggs",
+      "date": "2024-06-18",
+      "time": "17:00",
+      "duration": "00:00",
+      "status": "pending",
+      "priority": "medium"
+    },
+    {
+      "id": "102",
+      "userId": "1",
+      "title": "Finish project",
+      "description": "Advanced To-Do App",
+      "date": "2024-06-20",
+      "time": "09:00",
+      "duration": "00:00",
+      "status": "pending",
+      "priority": "high"
+    },
+    {
+      "id": "e0b32c75-91d3-4dab-ba10-0a4ac3710e16",
+      "title": "shopping",
+      "description": "grocery",
+      "date": "2025-07-26",
+      "time": "17:51",
+      "duration": "01:18",
+      "priority": "high",
+      "status": "done",
+      "userId": "e813"
+    },
+    {
+      "id": "c3a12821-f147-4815-bfe5-e886c60cf8be",
+      "title": "Making Breakfast",
+      "description": "making bites of bread and cheese and walnuts",
+      "date": "2025-08-02",
+      "time": "06:00",
+      "duration": "00:00",
+      "priority": "high",
+      "status": "in progress",
+      "userId": "e813"
+    },
+    {
+      "id": "9540b7c9-3fe9-4f1c-b7f0-aa93eda3d036",
+      "title": "watching series",
+      "description": "this way up series s02e02",
+      "date": "2025-08-02",
+      "time": "19:00",
+      "duration": "00:00",
+      "priority": "low",
+      "status": "cancelled",
+      "userId": "e813"
+    },
+    {
+      "id": "53577526-013f-482c-9c9b-bc525255f2d0",
+      "title": "commiting to github",
+      "description": "",
+      "date": "2025-08-02",
+      "time": "19:57",
+      "duration": "00:00",
+      "priority": "high",
+      "status": "done",
+      "userId": "e813"
+    }
+  ]
+}
